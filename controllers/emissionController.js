@@ -96,6 +96,7 @@ exports.getAllEmissionEntries = async (req, res) => {
 exports.getEmissionEntryById = async (req, res) => {
   try {
     const { id } = req.params;
+
     const result = await pool.query(
       `SELECT * FROM fn_get_emission_entry_by_id($1)`,
       [id]

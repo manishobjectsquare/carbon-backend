@@ -117,7 +117,7 @@ exports.getOrganizationById = async (req, res) => {
 
 exports.getAllOrganizationsPaginated = async (req, res) => {
   try {
-    const limit = parseInt(req.query.limit) || 10;
+    const limit = parseInt(req.query.limit) || 100;
     const offset = parseInt(req.query.offset) || 0;
 
     const query = {
